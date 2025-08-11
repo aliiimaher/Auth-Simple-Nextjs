@@ -1,0 +1,66 @@
+.page {
+}
+
+.card {
+  .row {
+    display: grid;
+    grid-template-columns: 64px 1fr auto;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 12px;
+
+    .avatar {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid rgba(255, 255, 255, 0.15);
+    }
+
+    .meta {
+      .name {
+        font-size: 18px;
+        font-weight: 700;
+      }
+      .email {
+        color: var(--muted);
+        font-size: 13px;
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    .row {
+      grid-template-columns: 48px 1fr;
+      gap: 8px;
+      align-items: flex-start;
+
+      .avatar {
+        width: 48px;
+        height: 48px;
+      }
+
+      .meta {
+        .name {
+          font-size: 16px;
+        }
+        .email {
+          font-size: 12px;
+        }
+      }
+
+      & > :last-child {
+        grid-column: 1 / -1;
+        justify-self: start;
+        margin-top: 6px;
+      }
+    }
+  }
+}
+
+.title {
+}
+.subtitle {
+}

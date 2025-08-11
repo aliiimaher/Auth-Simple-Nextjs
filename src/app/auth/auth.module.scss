@@ -1,0 +1,22 @@
+.page {
+}
+
+.card {
+  form {
+    display: grid;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .foot {
+    margin-top: 8px;
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+  }
+}
+
+.title {
+}
+.subtitle {
+}
